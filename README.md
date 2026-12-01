@@ -1,6 +1,6 @@
 ## Hi there 👋 I am Savani Bhimellu 
 
-<p align="center"><b>AIML Engineering Student 🧠 | AI Engineer 🎨 | Tech Artist 🌌</b></p>
+<p align="center"><b>AIML Engineering Student 🧠 | AI Engineer 🎨 | Tech Enthusiast 🌌</b></p>
 
 ### 🕹️ Git Activity Grid
 <img src="https://pacman.abozanona.me?username=Savani888" />
